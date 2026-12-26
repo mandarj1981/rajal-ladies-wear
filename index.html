@@ -1,0 +1,1064 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6f1">
+  <meta name="description" content="Discover short kurtis and coordinated sets at Rajal Ladies Wear, Vadodara.">
+  <title>Rajal Ladies Wear | Elegance • Style • Confidence</title>
+  <style>
+    :root {
+      font-family: Arial, sans-serif;
+      color: #392f2c;
+      background: #fffcf9;
+      font-synthesis: none;
+      --rose: #b8797c;
+      --rose-dark: #986366;
+      --ink: #392f2c;
+      --muted: #827875;
+      --line: #eadfda;
+      --cream: #f7eee8
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button,
+    input {
+      font: inherit
+    }
+
+    button {
+      cursor: pointer
+    }
+
+    .announcement {
+      background: #8e6261;
+      color: #fff;
+      text-align: center;
+      padding: 9px;
+      font-size: 11px;
+      letter-spacing: .12em
+    }
+
+    .announcement span {
+      margin: 0 12px;
+      color: #f3d6c5
+    }
+
+    .header {
+      height: 94px;
+      padding: 0 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #f0e8e3
+    }
+
+    .brand img {
+      width: 220px;
+      height: 76px;
+      object-fit: contain
+    }
+
+    .nav {
+      display: flex;
+      gap: 27px;
+      font-size: 12px;
+      letter-spacing: .04em
+    }
+
+    .nav a:hover,
+    .footer a:hover {
+      color: var(--rose)
+    }
+
+    .header-wa,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--rose);
+      color: #fff;
+      padding: 13px 19px;
+      border: 0;
+      font-size: 12px;
+      letter-spacing: .04em;
+      transition: .2s
+    }
+
+    .header-wa:hover,
+    .btn:hover {
+      background: var(--rose-dark);
+      transform: translateY(-1px)
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      font-size: 23px
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 570px;
+      background: var(--cream)
+    }
+
+    .hero-copy {
+      padding: 90px 10% 65px 13%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      flex-direction: column
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: .2em;
+      color: var(--rose-dark);
+      font-weight: 700
+    }
+
+    .hero h1,
+    .section h2,
+    .intro h2,
+    .story h2,
+    .contact-strip h2 {
+      font-family: Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(37px, 4vw, 58px);
+      line-height: 1.13;
+      margin: 15px 0
+    }
+
+    .hero h1 em,
+    .intro h2 em,
+    .story h2 em,
+    .contact-strip h2 em {
+      color: var(--rose);
+      font-weight: 500
+    }
+
+    .hero-copy>p:not(.eyebrow) {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+      max-width: 390px;
+      margin: 8px 0 25px
+    }
+
+    .hero-note {
+      margin-top: 32px;
+      color: #8f7e77;
+      font-size: 11px;
+      letter-spacing: .08em
+    }
+
+    .hero-note span {
+      color: var(--rose);
+      font-size: 19px;
+      margin-right: 8px
+    }
+
+    .hero-image {
+      position: relative;
+      min-height: 570px
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      inset: 0;
+      object-fit: cover;
+      object-position: center 30%
+    }
+
+    .image-caption {
+      position: absolute;
+      bottom: 26px;
+      right: 26px;
+      background: #fffdf9ef;
+      padding: 17px 22px;
+      font: 12px Georgia, serif;
+      letter-spacing: .14em
+    }
+
+    .image-caption span {
+      display: block;
+      font: 10px Arial, sans-serif;
+      letter-spacing: .04em;
+      color: var(--muted);
+      margin-top: 5px
+    }
+
+    .intro {
+      text-align: center;
+      padding: 75px 20px 48px
+    }
+
+    .ornament {
+      color: var(--rose);
+      font-size: 22px
+    }
+
+    .intro p {
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    .intro h2 {
+      font-size: 35px;
+      margin: 8px
+    }
+
+    .section {
+      padding: 65px 7%
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin-bottom: 28px;
+      gap: 20px
+    }
+
+    .section-head h2 {
+      font-size: 39px;
+      margin: 8px 0 0
+    }
+
+    .section-desc,
+    .product-total {
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
+    }
+
+    .category-card {
+      position: relative;
+      text-align: left;
+      padding: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      color: var(--ink)
+    }
+
+    .category-card>img {
+      width: 100%;
+      height: 355px;
+      object-fit: cover;
+      transition: transform .5s
+    }
+
+    .category-card:hover>img {
+      transform: scale(1.035)
+    }
+
+    .category-number {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: #fffdf0e8;
+      padding: 8px 10px;
+      font: 14px Georgia, serif;
+      color: var(--rose-dark)
+    }
+
+    .category-card>div {
+      padding: 20px
+    }
+
+    .category-card h3 {
+      font: 22px Georgia, serif;
+      margin: 0 0 6px
+    }
+
+    .category-card p {
+      font-size: 11px;
+      color: var(--muted)
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--rose-dark);
+      font-size: 12px;
+      font-weight: 600
+    }
+
+    .products-section {
+      background: #fff
+    }
+
+    .product-tools {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 25px
+    }
+
+    .search {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border: 1px solid var(--line);
+      padding: 0 12px;
+      max-width: 420px;
+      flex: 1
+    }
+
+    .search input {
+      border: 0;
+      outline: 0;
+      padding: 12px 0;
+      width: 100%
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px
+    }
+
+    .product-card {
+      min-width: 0
+    }
+
+    .product-image {
+      width: 100%;
+      height: 390px;
+      padding: 0;
+      border: 0;
+      background: #f4eee9;
+      position: relative;
+      overflow: hidden
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .4s
+    }
+
+    .product-image:hover img {
+      transform: scale(1.04)
+    }
+
+    .product-image span {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: #fff;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10px
+    }
+
+    .product-info {
+      padding: 14px 2px
+    }
+
+    .product-info>p {
+      font-size: 9px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--rose-dark)
+    }
+
+    .product-info h3 {
+      font: 19px Georgia, serif;
+      margin: 5px 0 12px
+    }
+
+    .product-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .product-bottom b {
+      font-size: 13px
+    }
+
+    .product-bottom a {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--rose-dark);
+      padding: 9px
+    }
+
+    .empty {
+      padding: 50px;
+      text-align: center;
+      color: var(--muted)
+    }
+
+    .story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8%;
+      align-items: center;
+      padding: 70px 12%;
+      background: var(--cream)
+    }
+
+    .story-image img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover
+    }
+
+    .story h2 {
+      font-size: 44px
+    }
+
+    .story>div>p:not(.eyebrow) {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.9;
+      max-width: 430px
+    }
+
+    .contact-strip {
+      padding: 55px 9%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .contact-strip h2 {
+      font-size: 36px;
+      margin: 7px 0
+    }
+
+    .footer {
+      background: #342c2a;
+      color: #f8eeea;
+      padding: 55px 7%;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 35px;
+      font-size: 11px;
+      line-height: 1.9
+    }
+
+    .footer-brand img {
+      width: 210px;
+      background: #fff;
+      border-radius: 2px
+    }
+
+    .footer-brand p {
+      letter-spacing: .15em;
+      font-size: 9px
+    }
+
+    .footer h4 {
+      font-size: 10px;
+      letter-spacing: .17em;
+      color: #d8aaa3
+    }
+
+    .footer p {
+      color: #d5c8c3
+    }
+
+    .footer a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px
+    }
+
+    .copyright {
+      margin-top: 30px;
+      font-size: 9px
+    }
+
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: #1c9c5b;
+      color: #fff;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 7px 25px #0002;
+      z-index: 15;
+      font-size: 25px
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: #211a18a8;
+      z-index: 30;
+      display: grid;
+      place-items: center;
+      padding: 20px
+    }
+
+    .modal-backdrop[hidden] {
+      display: none
+    }
+
+    .product-modal {
+      background: #fffdfb;
+      max-width: 760px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative
+    }
+
+    .product-modal>img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover
+    }
+
+    .product-modal>div {
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px
+    }
+
+    .product-modal h2 {
+      font: 30px Georgia, serif;
+      margin: 0
+    }
+
+    .product-modal h3 {
+      color: var(--rose-dark);
+      margin: 0
+    }
+
+    .product-modal p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.7
+    }
+
+    .modal-close {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+      background: #fff;
+      border: 0;
+      padding: 8px;
+      z-index: 2
+    }
+
+    @media(max-width:900px) {
+      .header {
+        padding: 0 4%;
+        height: 78px
+      }
+
+      .brand img {
+        width: 175px;
+        height: 65px
+      }
+
+      .nav {
+        gap: 13px;
+        font-size: 10px
+      }
+
+      .header-wa {
+        padding: 10px;
+        font-size: 10px
+      }
+
+      .hero-copy {
+        padding: 55px 8%
+      }
+
+      .hero,
+      .hero-image {
+        min-height: 490px
+      }
+
+      .category-card>img {
+        height: 280px
+      }
+
+      .product-image {
+        height: 310px
+      }
+
+      .footer {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:650px) {
+      .announcement {
+        font-size: 9px
+      }
+
+      .header {
+        height: 70px
+      }
+
+      .mobile-toggle {
+        display: block
+      }
+
+      .brand img {
+        width: 150px;
+        height: 60px
+      }
+
+      .header-wa {
+        font-size: 0;
+        padding: 10px
+      }
+
+      .header-wa .icon {
+        font-size: 18px
+      }
+
+      .nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        box-shadow: 0 10px 15px #0001;
+        padding: 20px;
+        flex-direction: column;
+        font-size: 13px
+      }
+
+      .nav.open {
+        display: flex
+      }
+
+      .hero {
+        grid-template-columns: 1fr
+      }
+
+      .hero-copy {
+        padding: 55px 8%
+      }
+
+      .hero h1 {
+        font-size: 43px
+      }
+
+      .hero-image {
+        min-height: 380px
+      }
+
+      .intro {
+        padding: 55px 15px 25px
+      }
+
+      .intro h2 {
+        font-size: 29px
+      }
+
+      .section {
+        padding: 45px 6%
+      }
+
+      .section-head {
+        align-items: flex-start;
+        flex-direction: column
+      }
+
+      .section-head h2 {
+        font-size: 32px
+      }
+
+      .category-grid {
+        grid-template-columns: 1fr;
+        gap: 17px
+      }
+
+      .category-card>img {
+        height: 340px
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px
+      }
+
+      .product-image {
+        height: 245px
+      }
+
+      .product-info h3 {
+        font-size: 16px
+      }
+
+      .story {
+        grid-template-columns: 1fr;
+        padding: 45px 8%;
+        gap: 28px
+      }
+
+      .story-image img {
+        height: 300px
+      }
+
+      .story h2 {
+        font-size: 38px
+      }
+
+      .contact-strip {
+        padding: 40px 7%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px
+      }
+
+      .contact-strip h2 {
+        font-size: 30px
+      }
+
+      .footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px 7%;
+        gap: 25px
+      }
+
+      .footer-brand img {
+        width: 145px
+      }
+
+      .product-modal {
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow: auto
+      }
+
+      .product-modal>img {
+        height: 250px
+      }
+
+      .product-modal>div {
+        padding: 24px
+      }
+     
+    }
+
+    .exhibition h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(37px,4vw,58px);line-height:1.13;margin:15px 0}
+    .exhibition{margin:25px 7% 65px;background:#f4e9e4;display:grid;grid-template-columns:1fr 1fr;min-height:390px}.exhibition-photo{min-height:390px}.exhibition-photo img{width:100%;height:100%;object-fit:cover}.exhibition-placeholder{height:100%;display:grid;place-items:center;font-size:100px;color:#c58e86}.exhibition-copy{padding:42px 9%}.exhibition h2{font-size:37px;margin:8px 0}.exhibition-copy>p:not(.eyebrow){font-size:13px;line-height:1.7;color:var(--muted)}.exhibition-detail{display:flex;gap:13px;align-items:center;margin:17px 0}.exhibition-detail svg{color:var(--rose-dark)}.exhibition-detail small,.exhibition-detail b{display:block}.exhibition-detail small{font-size:9px;letter-spacing:.15em;color:var(--muted);margin-bottom:4px}.exhibition-detail b{font-size:12px;font-weight:600}.exhibition-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    .outline-btn{border:1px solid var(--rose);padding:12px 17px;font-size:11px;color:var(--rose-dark)}
+
+      @media screen and (max-width:650px)  {
+       .exhibition{margin:15px 6% 45px;grid-template-columns:1fr}.exhibition-photo{min-height:230px}.exhibition-copy{padding:30px 7%}
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="announcement">A little elegance for every occasion <span>✦</span> Discover the latest collection</div>
+  <header class="header">
+    <button class="mobile-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <a href="#home" class="brand"><img src="images/rajal-logo.jpg" alt="Rajal Ladies Wear"></a>
+    <nav class="nav" id="main-nav"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#products">Our
+        Products</a><a href="#exhibition">Exhibition</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+    <a class="header-wa"
+      href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear!%20I%20would%20like%20to%20know%20more%20about%20your%20collection."
+      target="_blank" rel="noreferrer"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" class="lucide lucide-message-circle">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+        </svg></span> WhatsApp us</a>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ELEGANCE · STYLE · CONFIDENCE</p>
+        <h1>Everyday elegance,<br><em>beautifully yours.</em></h1>
+        <p>Thoughtfully chosen styles for the moments that make you, you.</p><a href="#collections" class="btn">Explore
+          collections&nbsp; ›</a>
+        <div class="hero-note"><span>✧</span> Curated with love in Vadodara</div>
+      </div>
+      <div class="hero-image"><img src="images/hero.jpg" alt="Rajal Ladies Wear models showcasing the collection">
+        <div class="image-caption">THE NEW EDIT <span>Discover your style</span></div>
+      </div>
+    </section>
+    <section class="intro"><span class="ornament">✦</span>
+      <p>Made for your everyday moments and special occasions</p>
+      <h2>Find a look that feels <em>like you.</em></h2>
+    </section>
+    <section class="section" id="collections">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">EXPLORE OUR EDITS</p>
+          <h2>Shop by collection</h2>
+        </div>
+        <p class="section-desc">A little something lovely, for every kind of day.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-scroll-products><img src="images/pro/Shorttop-orange.jpeg"
+            alt="Short Kurtis"><span class="category-number">01</span>
+          <div>
+            <h3>Short Kurtis</h3>
+            <p>Easy elegance for every day</p><span class="text-link">Explore&nbsp; ↗</span>
+          </div>
+        </button>
+        <button class="category-card" data-scroll-products><img src="images/pro/lightgreen2peace.jpeg"
+            alt="Kurti Pyjama – 2 Piece Sets"><span class="category-number">02</span>
+          <div>
+            <h3>Kurti Pyjama – 2 Piece Sets</h3>
+            <p>A perfectly paired look</p><span class="text-link">Explore&nbsp; ↗</span>
+          </div>
+        </button>
+        <button class="category-card" data-scroll-products><img src="images/products/suit-printed.jpg"
+            alt="Kurti Sets with Dupatta – 3 Piece Sets"><span class="category-number">03</span>
+          <div>
+            <h3>Kurti Sets with Dupatta – 3 Piece Sets</h3>
+            <p>Complete looks for every occasion</p><span class="text-link">Explore&nbsp; ↗</span>
+          </div>
+        </button>
+      </div>
+    </section>
+    <section class="exhibition" id="exhibition">
+      <div class="exhibition-photo"><img src="images/exhibition.jpg"></div>
+      <div class="exhibition-copy">
+        <p class="eyebrow">MEET US IN PERSON</p>
+        <h2>Archu's Uttarayan Special Exhibition</h2>
+        <p>Come discover our latest collection in person. We would love to meet you!</p>
+        <div class="exhibition-detail"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-store">
+            <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path>
+            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+            <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path>
+            <path d="M2 7h20"></path>
+            <path
+              d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7">
+            </path>
+          </svg><span><small>STALL NUMBER</small><b>16</b></span></div>
+        <div class="exhibition-detail"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-calendar-days">
+            <path d="M8 2v4"></path>
+            <path d="M16 2v4"></path>
+            <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+            <path d="M3 10h18"></path>
+            <path d="M8 14h.01"></path>
+            <path d="M12 14h.01"></path>
+            <path d="M16 14h.01"></path>
+            <path d="M8 18h.01"></path>
+            <path d="M12 18h.01"></path>
+            <path d="M16 18h.01"></path>
+          </svg><span><small>EXHIBITION DATES</small><b>31/12/2026 – 1/1/2027</b></span></div>
+        <div class="exhibition-detail"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-map-pin">
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+            </path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg><span><small>VENUE &amp; ADDRESS</small><b>Nilamber Triumph Nilamber Triumph, Nilamber Circle, Gotri,
+              Vasna Road, varodara</b></span></div>
+        <div class="exhibition-actions"><a class="btn" href="https://maps.app.goo.gl/PZxdX3byTGmAFvFH7" target="_blank"
+            rel="noreferrer">Get directions <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" class="lucide lucide-map-pinned">
+              <path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0">
+              </path>
+              <circle cx="12" cy="8" r="2"></circle>
+              <path
+                d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712">
+              </path>
+            </svg></a><a class="outline-btn"
+            href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear%2C%20please%20share%20details%20about%20your%20exhibition."
+            target="_blank" rel="noreferrer">Ask on WhatsApp</a></div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">THE RAJAL COLLECTION</p>
+          <h2>Pieces to fall in love with</h2>
+        </div><span class="product-total" id="product-total">16 styles</span>
+      </div>
+      <div class="product-tools"><label class="search"><span aria-hidden="true">⌕</span><input id="product-search"
+            type="search" placeholder="Search styles or product code..." aria-label="Search products"></label></div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty" id="empty-message" hidden>No styles found. Try another search.</div>
+    </section>
+    <section class="story" id="about">
+      <div class="story-image"><img src="images/brand-model.jpg" alt="Rajal model wearing a red kurti" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">A NOTE FROM RAJAL</p>
+        <h2>Style is personal.<br><em>Make it yours.</em></h2>
+        <p>At Rajal Ladies Wear, we believe the right outfit brings comfort, confidence and joy. Explore our
+          thoughtfully selected kurtis and coordinated sets, and find pieces that feel just right for you.</p><a
+          href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear!%20I%20would%20love%20to%20know%20more%20about%20your%20collections."
+          class="text-link" target="_blank" rel="noreferrer">Get in touch&nbsp; ↗</a>
+      </div>
+    </section>
+    <section class="contact-strip" id="contact">
+      <div>
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2>Let's find your <em>next favourite.</em></h2>
+      </div><a class="btn"
+        href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear!%20Please%20help%20me%20explore%20your%20collection."
+        target="_blank" rel="noreferrer">Chat on WhatsApp&nbsp; <svg xmlns="http://www.w3.org/2000/svg" width="17"
+          height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" class="lucide lucide-message-circle">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+        </svg></a>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-brand"><img src="images/rajal-logo.jpg" alt="Rajal Ladies Wear">
+      <p>Elegance · Style · Confidence</p>
+    </div>
+    <div>
+      <h4>VISIT US</h4>
+      <p>B-65, Anmol Park, Laxmipura,<br>Vadodara, Gujarat – 390023</p><a
+        href="https://maps.google.com/?q=B-65+Anmol+Park+Laxmipura+Vadodara+Gujarat+390023" target="_blank"
+        rel="noreferrer">Get directions ↗</a>
+    </div>
+    <div>
+      <h4>CONTACT</h4>
+      <p>8758679662<br>rnbhave27@gmail.com</p><a href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear!"
+        target="_blank" rel="noreferrer">WhatsApp us ↗</a>
+    </div>
+    <div>
+      <h4>FOLLOW ALONG</h4><a href="#contact">Instagram</a>
+      <p class="copyright">© 2026 Rajal Ladies Wear. All rights reserved.</p>
+    </div>
+  </footer>
+  <a class="floating-wa"
+    href="https://wa.me/918758679662?text=Hello%20Rajal%20Ladies%20Wear!%20I%20would%20like%20to%20enquire%20about%20your%20collection."
+    target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="17"
+      height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" class="lucide lucide-message-circle">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+    </svg></a>
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name"><button
+        class="modal-close" id="modal-close" aria-label="Close details">✕</button><img id="modal-image" alt="">
+      <div>
+        <p class="eyebrow" id="modal-code"></p>
+        <h2 id="modal-name"></h2>
+        <h3 id="modal-price"></h3>
+        <p id="modal-description"></p><a class="btn" id="modal-enquire" target="_blank" rel="noreferrer">Enquire on
+          WhatsApp&nbsp; <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-message-circle">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+          </svg></a>
+      </div>
+    </section>
+  </div>
+  <script>
+    const image = {
+      kurtiOrange: "images/products/kurti-orange.jpg", kurtiTeal: "images/products/kurti-teal.jpg", suitPrinted: "images/products/suit-printed.jpg",
+      shortBlue: "images/pro/Shorttop-blue.jpeg", shortGreen: "images/pro/Shorttop-lightGreen.jpeg", shortOrange: "images/pro/Shorttop-orange.jpeg",
+      shortPeacock: "images/pro/Shorttop-pepcock.jpeg", shortPurpleDotted: "images/pro/Shorttop-purple-dotted.jpeg",
+      shortPurple: "images/pro/Shorttop-purple.jpeg", shortDesign: "images/pro/Shorttop-design.jpeg", shortElephant: "images/pro/Shorttop-hati.jpeg",
+      shortRed: "images/pro/Shorttop-red.jpeg", setGreen: "images/pro/lightgreen2peace.jpeg", setPurple: "images/pro/purpel2peace.jpeg",
+      setRed: "images/pro/red2peace.jpeg", setRedMirror: "images/pro/redMerror2peace.jpeg"
+    };
+    const products = [
+      { name: "Everyday Printed Short Kurti", code: "RLW-001", category: "Short Kurtis", price: 899, image: image.kurtiOrange, description: "A graceful everyday kurti with a comfortable fit." },
+      { name: "Classic Cotton Kurti Pyjama Set", code: "RLW-002", category: "Kurti Pyjama – 2 Piece Sets", price: 1199, image: image.kurtiTeal, description: "A coordinated kurti and pyjama set for effortless style." },
+      { name: "Floral Three Piece Suit Set", code: "RLW-003", category: "Kurti Sets with Dupatta – 3 Piece Sets", price: 2199, image: image.suitPrinted, description: "Kurti, matching pyjama and dupatta in one elegant set." },
+      { name: "Short Top - Blue", code: "RLW-ST-001", category: "Short Kurtis", price: 899, image: image.shortBlue, description: "Blue short top." },
+      { name: "Short Top - Light Green", code: "RLW-ST-002", category: "Short Kurtis", price: 899, image: image.shortGreen, description: "Light green short top." },
+      { name: "Short Top - Orange", code: "RLW-ST-003", category: "Short Kurtis", price: 899, image: image.shortOrange, description: "Orange short top." },
+      { name: "Short Top - Peacock Print", code: "RLW-ST-004", category: "Short Kurtis", price: 899, image: image.shortPeacock, description: "Peacock print short top." },
+      { name: "Short Top - Purple Dotted", code: "RLW-ST-005", category: "Short Kurtis", price: 899, image: image.shortPurpleDotted, description: "Purple dotted short top." },
+      { name: "Short Top - Purple", code: "RLW-ST-006", category: "Short Kurtis", price: 899, image: image.shortPurple, description: "Purple short top." },
+      { name: "Printed Short Top", code: "RLW-ST-007", category: "Short Kurtis", price: 899, image: image.shortDesign, description: "Printed short top." },
+      { name: "Elephant Print Short Top", code: "RLW-ST-008", category: "Short Kurtis", price: 899, image: image.shortElephant, description: "Elephant print short top." },
+      { name: "Short Top - Red", code: "RLW-ST-009", category: "Short Kurtis", price: 899, image: image.shortRed, description: "Red short top." },
+      { name: "Light Green Two-Piece Set", code: "RLW-2P-001", category: "Kurti Pyjama – 2 Piece Sets", price: 1199, image: image.setGreen, description: "Light green kurti and pyjama two-piece set." },
+      { name: "Purple Two-Piece Set", code: "RLW-2P-002", category: "Kurti Pyjama – 2 Piece Sets", price: 1199, image: image.setPurple, description: "Purple kurti and pyjama two-piece set." },
+      { name: "Red Two-Piece Set", code: "RLW-2P-003", category: "Kurti Pyjama – 2 Piece Sets", price: 1199, image: image.setRed, description: "Red kurti and pyjama two-piece set." },
+      { name: "Red Mirror Work Two-Piece Set", code: "RLW-2P-004", category: "Kurti Pyjama – 2 Piece Sets", price: 1199, image: image.setRedMirror, description: "Red mirror work kurti and pyjama two-piece set." }
+    ];
+    const grid = document.getElementById("product-grid");
+    const search = document.getElementById("product-search");
+    const modal = document.getElementById("product-modal");
+    const money = value => "₹" + new Intl.NumberFormat("en-IN").format(value);
+    function wa(text) { return "https://wa.me/918758679662?text=" + encodeURIComponent(text) }
+    function renderProducts() {
+      const query = search.value.trim().toLowerCase();
+      const shown = products.filter(p => (p.name + " " + p.code + " " + p.category).toLowerCase().includes(query));
+      document.getElementById("product-total").textContent = shown.length + " styles";
+      document.getElementById("empty-message").hidden = shown.length !== 0;
+      grid.innerHTML = shown.map(p => `<article class="product-card"><button class="product-image" data-product="${p.code}" aria-label="View ${p.name} details"><img src="${p.image}" alt="${p.name}" loading="lazy"><span>View details&nbsp; ↗</span></button><div class="product-info"><p>${p.category}</p><h3>${p.name}</h3><div class="product-bottom"><b>${money(p.price)}</b><a href="${wa(`Hello Rajal Ladies Wear! I am interested in ${p.name} (${p.code}). Please share availability, final price and delivery charges.`)}" target="_blank" rel="noreferrer" aria-label="Enquire about ${p.name} on WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></a></div></div></article>`).join("");
+    }
+    function openProduct(code) {
+      const p = products.find(item => item.code === code);
+      if (!p) return;
+      document.getElementById("modal-image").src = p.image;
+      document.getElementById("modal-image").alt = p.name;
+      document.getElementById("modal-code").textContent = p.code;
+      document.getElementById("modal-name").textContent = p.name;
+      document.getElementById("modal-price").textContent = money(p.price);
+      document.getElementById("modal-description").textContent = p.description;
+      document.getElementById("modal-enquire").href = wa(`Hello Rajal Ladies Wear! I am interested in ${p.name} (${p.code}). Please share availability, final price and delivery charges.`);
+      modal.hidden = false;
+      document.getElementById("modal-close").focus();
+    }
+    grid.addEventListener("click", event => { const button = event.target.closest("[data-product]"); if (button) openProduct(button.dataset.product) });
+    search.addEventListener("input", renderProducts);
+    document.getElementById("modal-close").addEventListener("click", () => modal.hidden = true);
+    modal.addEventListener("click", event => { if (event.target === modal) modal.hidden = true });
+    document.addEventListener("keydown", event => { if (event.key === "Escape") modal.hidden = true });
+    document.querySelectorAll("[data-scroll-products]").forEach(button => button.addEventListener("click", () => document.getElementById("products").scrollIntoView({ behavior: "smooth" })));
+    const menuToggle = document.getElementById("menu-toggle"), nav = document.getElementById("main-nav");
+    menuToggle.addEventListener("click", () => { const open = nav.classList.toggle("open"); menuToggle.setAttribute("aria-expanded", String(open)); menuToggle.textContent = open ? "✕" : "☰" });
+    nav.addEventListener("click", event => { if (event.target.closest("a")) { nav.classList.remove("open"); menuToggle.setAttribute("aria-expanded", "false"); menuToggle.textContent = "☰" } });
+    renderProducts();
+  </script>
+</body>
+
+</html>
